@@ -41,7 +41,7 @@
 
 1. 环境要求：
     - 操作系统：Windows 10/11
-    - 软件环境：Git、Visual Studio 2026
+    - 软件环境：Git、Visual Studio 2026、.NET SDK 11.0.100 或更高的 11.0 版本
     - 网络环境：正常访问 GitHub
     - 工作负载：请打开解决方案查看
 

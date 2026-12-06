@@ -16,7 +16,6 @@
 		<!-- Unpackaged builds still need fresh XBF and Toolkit styles in the application PRI. -->
 		<AppxGeneratePriEnabled>true</AppxGeneratePriEnabled>
 		<StartupHookSupport>true</StartupHookSupport>
-		<LangVersion>preview</LangVersion>
 		<WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
 		<PublishAot>True</PublishAot>
 		<BuiltInComInteropSupport>true</BuiltInComInteropSupport>

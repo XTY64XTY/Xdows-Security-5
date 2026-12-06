@@ -41,7 +41,7 @@ See the [documentation](https://docs.xiguastudio.top/en-US/Xdows-Security-5/get-
 
 1. Requirements:
     - Operating System: Windows 10/11
-    - Software: Git, Visual Studio 2026
+    - Software: Git, Visual Studio 2026, .NET SDK 11.0.100 or later in the 11.0 release line
     - Network: Normal access to GitHub
     - Workloads: Please open the solution to check
 
