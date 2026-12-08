@@ -39,7 +39,10 @@ namespace Xdows_Security.Views
             _languageChangedSubscribed = true;
         }
 
-        private void OnLanguageChanged(object? sender, EventArgs e) => FilterCategoryCards(SettingsSearchBox.Text);
+        private void OnLanguageChanged(object? sender, EventArgs e)
+        {
+            FilterCategoryCards(SettingsSearchBox.Text);
+        }
 
         private void SettingsSearchBox_TextChanged(AutoSuggestBox sender, AutoSuggestBoxTextChangedEventArgs args)
         {
@@ -77,10 +80,7 @@ namespace Xdows_Security.Views
         {
             SettingsCategoryDefinition? category = SettingsCategories.All.FirstOrDefault(
                 candidate => !string.IsNullOrEmpty(candidate.HomeCardName) &&
-                             FindName(candidate.HomeCardName) == sender);
-            if (category is null)
-                throw new InvalidOperationException("The clicked card is not a registered settings category.");
-
+                             FindName(candidate.HomeCardName) == sender) ?? throw new InvalidOperationException("The clicked card is not a registered settings category.");
             App.MainWindow?.OpenSettingsCategory(category.Key);
         }
     }
